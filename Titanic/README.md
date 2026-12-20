@@ -11,8 +11,7 @@ An end-to-end walkthrough of the Kaggle [Titanic](https://www.kaggle.com/competi
 | Logistic regression (L1/L2 mix, polynomial terms searched) | `GridSearchCV` | ~83.0% |
 | XGBoost | grid search over 8 hyperparameters | ~84.5% |
 
-The tuned XGBoost model scored **77%** on the Kaggle test set. The best configuration was selected on the CV data which is optimistic due to noise in the test dataset.
-
+The tuned XGBoost model scored **77%** on the Kaggle test set. The best configuration was selected on the CV data which makes the CV scores optimistic.
 ## The Notebook
 
 - **Feature engineering:** titles are extracted from names, family size, fare per person (using shared ticket counts) with log scaling, deck letters from cabin numbers.
