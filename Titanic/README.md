@@ -2,7 +2,7 @@
 
 An end-to-end walkthrough of the Kaggle [Titanic](https://www.kaggle.com/competitions/titanic) competition, built to demonstrate feature engineering, preprocessing and model tuning with **Pandas**, **Scikit-Learn**, **XGBoost** and **Seaborn**.
 
-📓 **Notebook:** [`titanic.ipynb`](titanic.ipynb)
+📓 **Notebook:** [`titanic.ipynb`](https://github.com/KernelSahanderz/Portfolio/blob/main/Titanic/Titanic.ipynb)
 
 # Summary
 
